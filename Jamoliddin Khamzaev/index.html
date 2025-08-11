@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jamoliddin Khamzaev - Marketing Professional</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation Header -->
+    <header id="navbar" class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <div class="profile-image">
+                        <img src="/image/Jamoliddin.jpeg"
+                            alt="Jamoliddin Khamzaev">
+                    </div>
+                    <div class="logo-text">
+                        <h1 class="gradient-text-purple-blue">Jamoliddin Khamzaev</h1>
+                        <p class="subtitle" id="nav-subtitle">Marketing Professional</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="desktop-nav">
+                    <button class="nav-btn active" data-page="home">
+                        <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6">
+                            </path>
+                        </svg>
+                        <span id="nav-home">Bosh sahifa</span>
+                    </button>
+                    <button class="nav-btn" data-page="projects">
+                        <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2-2v2m8 0H8m8 0v2a2 2 0 01-2 2H10a2 2 0 01-2-2V6">
+                            </path>
+                        </svg>
+                        <span id="nav-projects">Loyihalar</span>
+                    </button>
+                    <button class="nav-btn" data-page="values">
+                        <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                            </path>
+                        </svg>
+                        <span id="nav-values">Qadriyatlar</span>
+                    </button>
+
+                    <!-- Language Switcher -->
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang="uz" title="O'zbek">🇺🇿</button>
+                        <button class="lang-btn" data-lang="ru" title="Русский">🇷🇺</button>
+                        <button class="lang-btn" data-lang="en" title="English"><span class="en-text">EN</span></button>
+                    </div>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <nav class="mobile-nav" id="mobile-nav">
+                <div class="mobile-nav-content">
+                    <button class="mobile-nav-btn active" data-page="home">
+                        <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6">
+                            </path>
+                        </svg>
+                        <span class="mobile-nav-home">Bosh sahifa</span>
+                    </button>
+                    <button class="mobile-nav-btn" data-page="projects">
+                        <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2-2v2m8 0H8m8 0v2a2 2 0 01-2 2H10a2 2 0 01-2-2V6">
+                            </path>
+                        </svg>
+                        <span class="mobile-nav-projects">Loyihalar</span>
+                    </button>
+                    <button class="mobile-nav-btn" data-page="values">
+                        <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                            </path>
+                        </svg>
+                        <span class="mobile-nav-values">Qadriyatlar</span>
+                    </button>
+
+                    <!-- Mobile Language Switcher -->
+                    <div class="mobile-lang-section">
+                        <div class="mobile-lang-title">
+                            <svg class="lang-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9v-9m0-9v9m0 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9">
+                                </path>
+                            </svg>
+                            <span>Language:</span>
+                        </div>
+                        <div class="mobile-lang-buttons">
+                            <button class="mobile-lang-btn active" data-lang="uz" title="O'zbek">🇺🇿</button>
+                            <button class="mobile-lang-btn" data-lang="ru" title="Русский">🇷🇺</button>
+                            <button class="mobile-lang-btn" data-lang="en" title="English"><span
+                                    class="en-text-mobile">EN</span></button>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Floating Background Elements -->
+        <div class="floating-bg">
+            <div class="float-element float-1"></div>
+            <div class="float-element float-2"></div>
+            <div class="float-element float-3"></div>
+        </div>
+
+        <!-- Home Page -->
+        <div id="page-home" class="page active">
+            <!-- Hero Section -->
+            <section class="hero-section">
+                <div class="hero-bg"></div>
+                <div class="hero-overlay"></div>
+                <div class="container">
+                    <div class="hero-content">
+                        <div class="hero-text">
+                            <div class="badge" id="hero-badge">Marketing Professional</div>
+                            <h1 class="hero-title" id="hero-name">Jamoliddin Khamzaev</h1>
+                            <p class="hero-subtitle" id="hero-experience">4+ yillik tajribaga ega marketing mutaxassisi
+                            </p>
+                            <p class="hero-description" id="hero-description">Kontent strategiyasi, reklama
+                                kampaniyalari, auditoriya tahlili va brend yondashuvi bo'yicha keng tajribaga ega
+                                mutaxassis. Har bir loyihada natijaga yo'naltirilgan yondashuv.</p>
+                            <div class="hero-buttons">
+                                <button class="btn btn-primary" data-page="projects">
+                                    <svg class="btn-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                    <span id="hero-view-projects">Loyihalarni ko'rish</span>
+                                    <svg class="btn-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14">
+                                        </path>
+                                    </svg>
+                                </button>
+                                <a href="https://t.me/jamoliddin_k" target="_blank" class="btn btn-secondary">
+                                    <svg class="btn-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                                    </svg>
+                                    <span id="hero-contact-telegram">Telegram orqali bog'lanish</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section class="about-section">
+                <div class="container">
+                    <div class="about-card">
+                        <div class="section-header">
+                            <h2 class="section-title" id="about-title">Men haqimda</h2>
+                            <div class="section-divider"></div>
+                        </div>
+                        <div class="about-content">
+                            <div class="about-quote">
+                                <p id="about-quote">"Marketing - bu san'at va fan orasidagi ko'prik. Men har bir
+                                    loyihada bu ikkilikni muvaffaqiyat bilan birlashtirib, mijozlar uchun maksimal
+                                    natija yaratishga intirilaman."</p>
+                            </div>
+                            <p id="about-education">Iqtisod va marketing yo'nalishi bo'yicha oliy ma'lumotga egaman.
+                                Ta'lim davomida nazariy bilimlarni amaliy ko'nikmalar bilan uyg'unlashtirish orqali
+                                mustahkam poydevor yaratdim.</p>
+                            <p id="about-experience">4+ yillik tajriba davomida turli sohalardan 10 dan ortiq loyihada
+                                ishladim. Har bir loyiha menga yangi ko'nikmalar va tajribalar bag'ishladi. KHISO ta'lim
+                                markazi, All Solar energiya kompaniyasi, Nafis Inter Lux dizayn studiyasi va boshqa
+                                nufuzli tashkilotlar bilan hamkorlik qildim.</p>
+                            <div class="mission-card">
+                                <h3 id="mission-title">Mening missiyam</h3>
+                                <p id="mission-description">Zamonaviy marketing vositalarini qo'llab, bizneslarni
+                                    raqamli olamda muvaffaqiyatga olib chiqish va ularning brendini kuchaytirishdir.</p>
+                                <button class="btn btn-outline" data-page="values" id="mission-button">Qadriyatlarimni
+                                    bilish</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section class="contact-section">
+                <div class="container">
+                    <div class="contact-content">
+                        <div class="section-header">
+                            <h2 class="section-title white" id="contact-title">Bog'lanish</h2>
+                            <div class="section-divider"></div>
+                        </div>
+                        <div class="contact-cards">
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <span>+998 90-015-55-00</span>
+                            </div>
+                            <div class="contact-card">
+                                <div class="contact-links">
+                                    <div class="contact-link">
+                                        <div class="contact-icon">
+                                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                                            </svg>
+                                        </div>
+                                        <a href="https://t.me/jamoliddin_k" target="_blank">@Jamoliddin_Khamzaev</a>
+                                    </div>
+                                    <div class="contact-link">
+                                        <div class="contact-icon">
+                                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M7 4V2a1 1 0 011-1h8a1 1 0 011 1v2h4a1 1 0 011 1v1a1 1 0 01-1 1h-1v11a2 2 0 01-2 2H6a2 2 0 01-2-2V7H3a1 1 0 01-1-1V5a1 1 0 011-1h4zM9 7v8l6-4-6-4z">
+                                                </path>
+                                            </svg>
+                                        </div>
+                                        <a href="https://instagram.com/jamoliddin_khamzaev"
+                                            target="_blank">@Jamoliddin_Khamzaev</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <a href="mailto:jamoliddinhamzayev@email.com">jamoliddinhamzayev@email.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Projects Page -->
+        <div id="page-projects" class="page">
+            <section class="projects-section">
+                <div class="container">
+                    <div class="section-header">
+                        <div class="badge" id="projects-badge">Portfoliyo</div>
+                        <h1 class="section-title gradient-text" id="projects-title">Loyihalarim</h1>
+                        <p class="section-subtitle" id="projects-subtitle">4+ yillik tajriba davomida turli sohalarda
+                            amalga oshirilgan 10+ loyiha. Har biri o'ziga xos yondashuv va innovatsion echimlar bilan.
+                        </p>
+                        <div class="section-divider"></div>
+                    </div>
+
+                    <div class="projects-grid">
+                        <!-- KHISO Project -->
+                        <div class="project-card khiso">
+                            <div class="project-bg-pattern"></div>
+                            <div class="project-content">
+                                <div class="project-logo">
+                                    <img src="/image/KHISO.png"
+                                        alt="KHISO">
+                                </div>
+                                <div class="project-info">
+                                    <h3 class="project-name">KHISO</h3>
+                                    <p class="project-description" id="khiso-description">Ta'lim sohasida zamonaviy
+                                        marketing strategiyalari va raqamli yechimlar orqali o'quvchilar sonini 3
+                                        baravar oshirish.</p>
+                                </div>
+                                <a href="https://www.instagram.com/all_solar/" target="_blank" class="project-btn">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14">
+                                        </path>
+                                    </svg>
+                                    <span class="project-view">Loyihani ko'rish</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- All Solar Project -->
+                        <div class="project-card all-solar">
+                            <div class="project-bg-pattern"></div>
+                            <div class="project-content">
+                                <div class="project-logo circular">
+                                    <img src="/image/ALl solar.png"
+                                        alt="All Solar">
+                                </div>
+                                <div class="project-info">
+                                    <h3 class="project-name">All Solar</h3>
+                                    <p class="project-description" id="allsolar-description">Quyosh energiyasi sohasida
+                                        brendni rivojlantirish va mijozlar bazasini kengaytirish bo'yicha kompleks
+                                        marketing yechimi.</p>
+                                </div>
+                                <a href="https://www.instagram.com/all_solar/" target="_blank" class="project-btn">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14">
+                                        </path>
+                                    </svg>
+                                    <span class="project-view">Loyihani ko'rish</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Nafis Inter Lux Project -->
+                        <div class="project-card nafis">
+                            <div class="project-bg-pattern"></div>
+                            <div class="project-content">
+                                <div class="project-logo">
+                                    <img src="/image/Nafis.png"
+                                        alt="Nafis Inter Lux">
+                                </div>
+                                <div class="project-info">
+                                    <h3 class="project-name">Nafis Inter Lux</h3>
+                                    <p class="project-description" id="nafis-description">Dizayn va interer sohasida
+                                        premium brend yaratish, target auditoriya bilan muloqot o'rnatish va savdo
+                                        hajmini oshirish.</p>
+                                </div>
+                                <a href="https://www.instagram.com/nafisdizayn/" target="_blank" class="project-btn">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14">
+                                        </path>
+                                    </svg>
+                                    <span class="project-view">Loyihani ko'rish</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Osiyo Travel Project -->
+                        <div class="project-card osiyo">
+                            <div class="project-bg-pattern"></div>
+                            <div class="project-content">
+                                <div class="project-logo square">
+                                    <img src="/image/Osiyo.png"
+                                        alt="Osiyo Travel">
+                                </div>
+                                <div class="project-info">
+                                    <h3 class="project-name">Osiyo Travel</h3>
+                                    <p class="project-description" id="osiyo-description">Turizm sohasida raqamli
+                                        marketing strategiyalari orqali xalqaro mijozlar jalb qilish va brend tan
+                                        olinishini oshirish.</p>
+                                </div>
+                                <a href="https://www.instagram.com/osiyotravel/" target="_blank" class="project-btn">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14">
+                                        </path>
+                                    </svg>
+                                    <span class="project-view">Loyihani ko'rish</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Akbar Avezov Project -->
+                        <div class="project-card akbar">
+                            <div class="project-bg-pattern"></div>
+                            <div class="project-content">
+                                <div class="project-logo circular">
+                                    <img src="/image/Akbar.png"
+                                        alt="Akbar Avezov">
+                                </div>
+                                <div class="project-info">
+                                    <h3 class="project-name">Akbar Avezov</h3>
+                                    <p class="project-description" id="akbar-description">Shaxsiy brend yaratish va
+                                        ijtimoiy tarmoqlarda ta'sir kuchini oshirish bo'yicha kompleks marketing
+                                        strategiya.</p>
+                                </div>
+                                <a href="https://www.instagram.com/akbar_avezov_dengiz/" target="_blank"
+                                    class="project-btn">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14">
+                                        </path>
+                                    </svg>
+                                    <span class="project-view">Loyihani ko'rish</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- More Projects Card -->
+                        <div class="project-card more-projects">
+                            <div class="more-content">
+                                <div class="more-icon">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
+                                    </svg>
+                                </div>
+                                <h3 id="more-projects">Ko'proq loyihalar</h3>
+                                <p id="more-progress">Ishlab chiqilmoqda</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CTA Section -->
+                    <div class="cta-section">
+                        <div class="cta-card">
+                            <h3 id="cta-title">Keling, birgalikda ishlaymiz!</h3>
+                            <p id="cta-description">Sizning loyihangiz uchun professional marketing echimlarini muhokama
+                                qilish va muvaffaqiyatga erishish yo'llarini topish uchun bog'laning.</p>
+                            <a href="https://t.me/jamoliddin_k" target="_blank" class="btn btn-primary">
+                                <svg class="btn-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z">
+                                    </path>
+                                </svg>
+                                <span id="cta-button">Bog'lanish</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Values Page -->
+        <div id="page-values" class="page">
+            <section class="values-section">
+                <div class="container">
+                    <div class="section-header">
+                        <div class="badge" id="values-badge">Qadriyatlar</div>
+                        <h1 class="section-title" id="values-title">Mening Qadriyatlarim</h1>
+                        <p class="section-subtitle" id="values-subtitle">Professional faoliyatimda
+                            qo'llab-quvvatlaydigan asosiy tamoyillar va qadriyatlar.</p>
+                        <div class="section-divider"></div>
+                    </div>
+
+                    <div class="values-grid">
+                        <!-- Honesty -->
+                        <div class="value-card honesty">
+                            <div class="value-bg-pattern"></div>
+                            <div class="value-content">
+                                <div class="value-icon">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <h3 id="honesty-title">Halollik</h3>
+                                <p id="honesty-description">Mijozlar bilan ochiq va halol munosabat o'rnatish, real
+                                    natijalarni va'da qilish hamda shaffof ish jarayonini ta'minlash.</p>
+                            </div>
+                        </div>
+
+                        <!-- Growth -->
+                        <div class="value-card growth">
+                            <div class="value-bg-pattern"></div>
+                            <div class="value-content">
+                                <div class="value-icon">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                                    </svg>
+                                </div>
+                                <h3 id="growth-title">O'sish</h3>
+                                <p id="growth-description">Doimiy o'rganish va rivojlanishga intilish, yangi
+                                    texnologiyalar va trendlarni kuzatib borish, professional ko'nikmalarni muntazam
+                                    oshirish.</p>
+                            </div>
+                        </div>
+
+                        <!-- Results -->
+                        <div class="value-card results">
+                            <div class="value-bg-pattern"></div>
+                            <div class="value-content">
+                                <div class="value-icon">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <h3 id="results-title">Natijalar</h3>
+                                <p id="results-description">Har bir loyihada aniq va o'lchanadigan natijalarga
+                                    erishishga e'tibor berish, mijozlar maqsadlarini birinchi o'ringa qo'yish.</p>
+                            </div>
+                        </div>
+
+                        <!-- Impact -->
+                        <div class="value-card impact">
+                            <div class="value-bg-pattern"></div>
+                            <div class="value-content">
+                                <div class="value-icon">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <h3 id="impact-title">Ta'sir</h3>
+                                <p id="impact-description">Har bir loyiha orqali ijobiy ta'sir yaratish, mijozlar
+                                    biznesiga qo'shilgan qiymat yaratish va uzoq muddatli muvaffaqiyatga hissa qo'shish.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stats Section -->
+                    <div class="stats-section">
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-number">10+</div>
+                                <div class="stat-label" id="stat-projects">Loyihalar</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">4+</div>
+                                <div class="stat-label" id="stat-experience">Yillik tajriba</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">80%</div>
+                                <div class="stat-label" id="stat-clients">Qaytgan mijozlar</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">24/7</div>
+                                <div class="stat-label" id="stat-support">Qo'llab-quvvatlash</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 id="footer-contact">Bog'lanish</h3>
+                    <div class="footer-links">
+                        <div class="footer-link">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                </path>
+                            </svg>
+                            <span>+998 90-015-55-00</span>
+                        </div>
+                        <div class="footer-link">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                            </svg>
+                            <a href="https://t.me/jamoliddin_k" target="_blank">@Jamoliddin_Khamzaev</a>
+                        </div>
+                        <div class="footer-link">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M7 4V2a1 1 0 011-1h8a1 1 0 011 1v2h4a1 1 0 011 1v1a1 1 0 01-1 1h-1v11a2 2 0 01-2 2H6a2 2 0 01-2-2V7H3a1 1 0 01-1-1V5a1 1 0 011-1h4zM9 7v8l6-4-6-4z">
+                                </path>
+                            </svg>
+                            <a href="https://instagram.com/jamoliddin_khamzaev" target="_blank">@Jamoliddin_Khamzaev</a>
+                        </div>
+                        <div class="footer-link">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                            <span>jamoliddinhamzayev@email.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 id="footer-quicklinks">Tezkor havolalar</h3>
+                    <div class="footer-nav">
+                        <button data-page="home" class="footer-nav-link" id="footer-home">Bosh sahifa</button>
+                        <button data-page="projects" class="footer-nav-link" id="footer-projects">Loyihalar</button>
+                        <button data-page="values" class="footer-nav-link" id="footer-values">Qadriyatlar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p id="footer-copyright">&copy; 2025 Jamoliddin Khamzaev. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
